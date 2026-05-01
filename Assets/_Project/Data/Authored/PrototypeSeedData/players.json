@@ -1,0 +1,299 @@
+[
+  {
+	"id": "player_001",
+	"first_name": "Lucas",
+	"last_name": "Rocha",
+	"handle": "Volt",
+	"primary_role": "carry",
+	"skill_rating": 67,
+	"adaptability": 62
+  },
+  {
+	"id": "player_002",
+	"first_name": "Mika",
+	"last_name": "Sato",
+	"handle": "Aegis",
+	"primary_role": "frontline",
+	"skill_rating": 71,
+	"adaptability": 70
+  },
+  {
+	"id": "player_003",
+	"first_name": "Noah",
+	"last_name": "Mendes",
+	"handle": "Halo",
+	"primary_role": "support",
+	"skill_rating": 63,
+	"adaptability": 66
+  },
+  {
+	"id": "player_004",
+	"first_name": "Ines",
+	"last_name": "Duarte",
+	"handle": "Blitz",
+	"primary_role": "carry",
+	"skill_rating": 64,
+	"adaptability": 58
+  },
+  {
+	"id": "player_005",
+	"first_name": "Tomas",
+	"last_name": "Vasquez",
+	"handle": "Bulwark",
+	"primary_role": "frontline",
+	"skill_rating": 69,
+	"adaptability": 64
+  },
+  {
+	"id": "player_006",
+	"first_name": "Elena",
+	"last_name": "Petrova",
+	"handle": "Luma",
+	"primary_role": "support",
+	"skill_rating": 66,
+	"adaptability": 72
+  },
+  {
+	"id": "player_007",
+	"first_name": "Rui",
+	"last_name": "Ferreira",
+	"handle": "Fang",
+	"primary_role": "carry",
+	"skill_rating": 72,
+	"adaptability": 60
+  },
+  {
+	"id": "player_008",
+	"first_name": "Sven",
+	"last_name": "Lindholm",
+	"handle": "Bastion",
+	"primary_role": "frontline",
+	"skill_rating": 74,
+	"adaptability": 55
+  },
+  {
+	"id": "player_009",
+	"first_name": "Clara",
+	"last_name": "Moreau",
+	"handle": "Muse",
+	"primary_role": "support",
+	"skill_rating": 68,
+	"adaptability": 68
+  },
+  {
+	"id": "player_010",
+	"first_name": "Diego",
+	"last_name": "Navarro",
+	"handle": "Rift",
+	"primary_role": "carry",
+	"skill_rating": 61,
+	"adaptability": 74
+  },
+  {
+	"id": "player_011",
+	"first_name": "Petra",
+	"last_name": "Novak",
+	"handle": "Anchor",
+	"primary_role": "frontline",
+	"skill_rating": 65,
+	"adaptability": 61
+  },
+  {
+	"id": "player_012",
+	"first_name": "Yuna",
+	"last_name": "Kim",
+	"handle": "Pulse",
+	"primary_role": "support",
+	"skill_rating": 70,
+	"adaptability": 67
+  },
+  {
+	"id": "player_013",
+	"first_name": "Andre",
+	"last_name": "Silva",
+	"handle": "Edge",
+	"primary_role": "carry",
+	"skill_rating": 58,
+	"adaptability": 65
+  },
+  {
+	"id": "player_014",
+	"first_name": "Marco",
+	"last_name": "Bellucci",
+	"handle": "Ward",
+	"primary_role": "frontline",
+	"skill_rating": 62,
+	"adaptability": 59
+  },
+  {
+	"id": "player_015",
+	"first_name": "Sara",
+	"last_name": "Nielsen",
+	"handle": "Gleam",
+	"primary_role": "support",
+	"skill_rating": 64,
+	"adaptability": 63
+  },
+  {
+	"id": "player_016",
+	"first_name": "Tiago",
+	"last_name": "Costa",
+	"handle": "Nova",
+	"primary_role": "carry",
+	"skill_rating": 75,
+	"adaptability": 78
+  },
+  {
+	"id": "player_017",
+	"first_name": "Anya",
+	"last_name": "Kovalenko",
+	"handle": "Stone",
+	"primary_role": "frontline",
+	"skill_rating": 73,
+	"adaptability": 57
+  },
+  {
+	"id": "player_018",
+	"first_name": "Lea",
+	"last_name": "Martin",
+	"handle": "Whisper",
+	"primary_role": "support",
+	"skill_rating": 69,
+	"adaptability": 71
+  },
+  {
+	"id": "player_019",
+	"first_name": "Mateo",
+	"last_name": "Rojas",
+	"handle": "Spark",
+	"primary_role": "carry",
+	"skill_rating": 60,
+	"adaptability": 69
+  },
+  {
+	"id": "player_020",
+	"first_name": "Jonas",
+	"last_name": "Becker",
+	"handle": "Titan",
+	"primary_role": "frontline",
+	"skill_rating": 66,
+	"adaptability": 60
+  },
+  {
+	"id": "player_021",
+	"first_name": "Aisha",
+	"last_name": "Haddad",
+	"handle": "Veil",
+	"primary_role": "support",
+	"skill_rating": 71,
+	"adaptability": 74
+  },
+  {
+	"id": "player_022",
+	"first_name": "Hugo",
+	"last_name": "Almeida",
+	"handle": "Slash",
+	"primary_role": "carry",
+	"skill_rating": 63,
+	"adaptability": 56
+  },
+  {
+	"id": "player_023",
+	"first_name": "Niko",
+	"last_name": "Jovanovic",
+	"handle": "Ironclad",
+	"primary_role": "frontline",
+	"skill_rating": 68,
+	"adaptability": 66
+  },
+  {
+	"id": "player_024",
+	"first_name": "Mara",
+	"last_name": "Ionescu",
+	"handle": "Bloom",
+	"primary_role": "support",
+	"skill_rating": 65,
+	"adaptability": 64
+  },
+  {
+	"id": "player_025",
+	"first_name": "Leon",
+	"last_name": "Pires",
+	"handle": "Viper",
+	"primary_role": "carry",
+	"skill_rating": 62,
+	"adaptability": 61
+  },
+  {
+	"id": "player_026",
+	"first_name": "Eva",
+	"last_name": "Markovic",
+	"handle": "Raze",
+	"primary_role": "carry",
+	"skill_rating": 68,
+	"adaptability": 73
+  },
+  {
+	"id": "player_027",
+	"first_name": "Dario",
+	"last_name": "Costa",
+	"handle": "Flare",
+	"primary_role": "carry",
+	"skill_rating": 59,
+	"adaptability": 66
+  },
+  {
+	"id": "player_028",
+	"first_name": "Mila",
+	"last_name": "Petrov",
+	"handle": "BulwarkX",
+	"primary_role": "frontline",
+	"skill_rating": 67,
+	"adaptability": 58
+  },
+  {
+	"id": "player_029",
+	"first_name": "Oscar",
+	"last_name": "Leitao",
+	"handle": "Crag",
+	"primary_role": "frontline",
+	"skill_rating": 64,
+	"adaptability": 69
+  },
+  {
+	"id": "player_030",
+	"first_name": "Nina",
+	"last_name": "Horvat",
+	"handle": "Forge",
+	"primary_role": "frontline",
+	"skill_rating": 71,
+	"adaptability": 63
+  },
+  {
+	"id": "player_031",
+	"first_name": "Iris",
+	"last_name": "Lopes",
+	"handle": "Echo",
+	"primary_role": "support",
+	"skill_rating": 63,
+	"adaptability": 75
+  },
+  {
+	"id": "player_032",
+	"first_name": "Marek",
+	"last_name": "Zoric",
+	"handle": "Shade",
+	"primary_role": "support",
+	"skill_rating": 66,
+	"adaptability": 67
+  },
+  {
+	"id": "player_033",
+	"first_name": "Sofia",
+	"last_name": "Ramalho",
+	"handle": "Prism",
+	"primary_role": "support",
+	"skill_rating": 70,
+	"adaptability": 72
+  }
+]

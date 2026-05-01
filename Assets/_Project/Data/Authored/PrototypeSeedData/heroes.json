@@ -1,0 +1,86 @@
+[
+  {
+	"id": "hero_001",
+	"name": "Blazewing",
+	"health": 92,
+	"attack": 19,
+	"attack_speed": 1.1
+  },
+  {
+	"id": "hero_002",
+	"name": "Stonejaw",
+	"health": 126,
+	"attack": 15,
+	"attack_speed": 0.82
+  },
+  {
+	"id": "hero_003",
+	"name": "Voltshade",
+	"health": 88,
+	"attack": 18,
+	"attack_speed": 1.18
+  },
+  {
+	"id": "hero_004",
+	"name": "Mistfang",
+	"health": 90,
+	"attack": 17,
+	"attack_speed": 1.12
+  },
+  {
+	"id": "hero_005",
+	"name": "Ironclaw",
+	"health": 122,
+	"attack": 18,
+	"attack_speed": 0.88
+  },
+  {
+	"id": "hero_006",
+	"name": "Sunflare",
+	"health": 96,
+	"attack": 16,
+	"attack_speed": 1.05
+  },
+  {
+	"id": "hero_007",
+	"name": "Nightcoil",
+	"health": 94,
+	"attack": 19,
+	"attack_speed": 1.08
+  },
+  {
+	"id": "hero_008",
+	"name": "Frosthorn",
+	"health": 118,
+	"attack": 16,
+	"attack_speed": 0.86
+  },
+  {
+	"id": "hero_009",
+	"name": "Riftblade",
+	"health": 110,
+	"attack": 20,
+	"attack_speed": 0.95
+  },
+  {
+	"id": "hero_010",
+	"name": "Thornmaw",
+	"health": 104,
+	"attack": 17,
+	"attack_speed": 0.98
+  },
+  {
+	"id": "hero_011",
+	"name": "Stormpike",
+	"health": 100,
+	"attack": 18,
+	"attack_speed": 1.02
+  },
+  {
+	"id": "hero_012",
+	"name": "Emberveil",
+	"health": 86,
+	"attack": 16,
+	"attack_speed": 1.15
+  }
+]

@@ -1,0 +1,42 @@
+[
+    {
+      "id": "red_wolves",
+      "name": "Red Wolves",
+      "short_name": "RW"
+    },
+    {
+      "id": "north_star",
+      "name": "North Star",
+      "short_name": "NS"
+    },
+    {
+      "id": "iron_pulse",
+      "name": "Iron Pulse",
+      "short_name": "IP"
+    },
+    {
+      "id": "solar_drift",
+      "name": "Solar Drift",
+      "short_name": "SD"
+    },
+    {
+      "id": "black_harbor",
+      "name": "Black Harbor",
+      "short_name": "BH"
+    },
+    {
+      "id": "crimson_forge",
+      "name": "Crimson Forge",
+      "short_name": "CF"
+    },
+    {
+      "id": "storm_crows",
+      "name": "Storm Crows",
+      "short_name": "SC"
+    },
+    {
+      "id": "golden_echo",
+      "name": "Golden Echo",
+      "short_name": "GE"
+    }
+  ]
